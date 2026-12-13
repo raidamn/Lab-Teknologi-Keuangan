@@ -1,9 +1,12 @@
-# Dashboard Analisis dan Prediksi Risiko Pembayaran BNPL
+# BNPL Risk Intelligence: Dashboard Analisis dan Prediksi Risiko Pembayaran BNPL
 
 Dashboard berbasis **Gradio** untuk menganalisis portofolio *Buy Now Pay Later* (BNPL) dan memprediksi risiko pembayaran calon pengguna menggunakan algoritma **Random Forest**.
 
 Proyek ini disusun untuk Ujian Akhir Semester mata kuliah **Lab Teknologi Keuangan**, Program Studi Bisnis Digital, Fakultas Ekonomika dan Bisnis, Universitas Diponegoro.
 
+> Hasil prediksi dalam proyek ini hanya untuk pembelajaran dan simulasi akademik, tidak untuk keputusan kredit sungguhan.
+
+Demo: https://300752d5a91f9be535.gradio.live/ (tautan Gradio sementara, berlaku paling lama satu minggu)
 
 ## Fitur Dashboard
 
@@ -26,14 +29,13 @@ Dataset yang digunakan adalah [Buy Now, Pay Later (BNPL) Dataset](https://www.ka
 ```
 ├── README.md
 ├── BNPL_Dashboard_(UAS_Fintech).ipynb   # seluruh kode: data, model, dan dashboard
-├── bnpl_dataset.csv                     # dataset dari Kaggle
 └── screenshots/                         # tampilan dashboard
 ```
 
 ## Cara Menjalankan
 
 1. Buka `BNPL_Dashboard_(UAS_Fintech).ipynb` di [Google Colab](https://colab.research.google.com/).
-2. Unggah `bnpl_dataset.csv` ke panel **Files** sehingga berada di `/content/bnpl_dataset.csv`.
+2. Unduh `bnpl_dataset.csv` dari [Kaggle](https://www.kaggle.com/datasets/bhanageviraj/buy-now-pay-later-bnpl-dataset), lalu unggah ke panel **Files** sehingga berada di `/content/bnpl_dataset.csv`.
 3. Pilih **Runtime → Run all**. Sel pertama akan memasang Gradio (`pip install -q gradio`).
 4. Tunggu proses *hyperparameter tuning* (CELL 8) selesai.
 5. Pada CELL 14, buka tautan yang muncul setelah tulisan `Running on public URL`.
@@ -90,7 +92,7 @@ Python, Google Colab, pandas, NumPy, scikit-learn, Matplotlib, Seaborn, joblib, 
 
 ## Penyusun
 
-**Raida Muna** (12010223140012)
+**Raida Muna** (NIM 12010223140012)
 Program Studi Bisnis Digital, Fakultas Ekonomika dan Bisnis, Universitas Diponegoro, 2026
 
 Dosen pengampu:
