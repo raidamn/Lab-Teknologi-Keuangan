@@ -1,10 +1,9 @@
-# BNPL Risk Intelligence: Dashboard Analisis dan Prediksi Risiko Pembayaran BNPL
+# Dashboard Analisis dan Prediksi Risiko Pembayaran BNPL
 
 Dashboard berbasis **Gradio** untuk menganalisis portofolio *Buy Now Pay Later* (BNPL) dan memprediksi risiko pembayaran calon pengguna menggunakan algoritma **Random Forest**.
 
 Proyek ini disusun untuk Ujian Akhir Semester mata kuliah **Lab Teknologi Keuangan**, Program Studi Bisnis Digital, Fakultas Ekonomika dan Bisnis, Universitas Diponegoro.
 
-> Hasil prediksi dalam proyek ini hanya untuk pembelajaran dan simulasi akademik, tidak untuk keputusan kredit sungguhan.
 
 ## Fitur Dashboard
 
