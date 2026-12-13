@@ -91,7 +91,7 @@ Python, Google Colab, pandas, NumPy, scikit-learn, Matplotlib, Seaborn, joblib, 
 
 ## Penyusun
 
-**Raida Muna** (NIM 12010223140012)
+**Raida Muna** (12010223140012)
 Program Studi Bisnis Digital, Fakultas Ekonomika dan Bisnis, Universitas Diponegoro, 2026
 
 Dosen pengampu:
